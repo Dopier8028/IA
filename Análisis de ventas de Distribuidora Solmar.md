@@ -13,7 +13,7 @@
 
 ## **2. Gráfica**
 
-**Imagen de la gráfica:** insertar aquí el archivo `de ejerciico.jfif`.
+**Imagen de la gráfica:** insertar aquí el archivo ![Representacion](ejercicio.jfif)
 
 - **Tipo:** Gráfica de barras agrupadas.
 - **Eje X:** Meses (julio, agosto y septiembre).
